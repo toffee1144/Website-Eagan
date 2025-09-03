@@ -1,0 +1,16 @@
+---
+image: images/32.jpg
+heading: Project 1: Portfolio Website
+body: This was my first web development project, focusing on fundamental HTML and CSS Grid layouts. I learned about semantic HTML, responsive design principles using media queries, and how to structure content for optimal readability and user experience. It served as a great foundation for future projects.
+---
+image: images/project2.jpeg
+heading: Project 2: Interactive Todo App
+body: For this project, I dove into JavaScript to create a dynamic Todo application. Users can add, delete, and mark tasks as complete. Key features include local storage integration to save tasks even after closing the browser, and event handling for user interactions. It significantly improved my understanding of DOM manipulation.
+---
+image: images/project3.jpeg
+heading: Project 3: Responsive Blog Design
+body: This project focused on designing a responsive blog layout that looks great on any device, from desktops to mobile phones. I utilized flexbox and CSS Grid extensively, along with mobile-first design strategies. The goal was to create an intuitive and visually appealing reading experience across various screen sizes.
+---
+image: images/project4.jpeg
+heading: Project 4: E-commerce Product Page
+body: This project involved creating a single product page for an e-commerce site, focusing on user interface design and interactive elements. Features include an image carousel, quantity selector, and 'add to cart' functionality using vanilla JavaScript. I emphasized clean design and accessibility.
